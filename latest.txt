@@ -1,0 +1,2 @@
+3TycsZQtSVjlSnmJOwnYr2+VSFDKTbQ5TQVZ5Li334muul2CfUUJ85etkxmTjz0xYEVQHV/mXt6Fz1EsxPkTBQ==
+{"version": "0.10.0", "notes": ["First version called Pigeonook", "Updates from inside the app"], "windows": {"name": "Pigeonook-0.10.0.exe", "size": 4772869, "sha256": "e8545484ec557c1b626a2c2ebcea9e1fd5654d75765247179c25a8487ff1c313"}, "android": {"name": "Pigeonook-0.10.0.apk", "size": 18023112, "sha256": "d854c7e053431e0fd27cd6e3248fe1b3e20d105e0a3449ed2fc166cd4e433cac"}}
