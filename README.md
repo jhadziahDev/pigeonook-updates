@@ -11,6 +11,8 @@ This page holds the installers. Pigeonook also looks here for updates.
 - **All your accounts together**, or one at a time, with Focused and Other inboxes.
 - **Automatic folders** for things like bills, orders and marketing. You can change what goes where.
 - **Shop offers that tidy themselves away.** Offers with a clear end date move to Trash the day after they end, whether or not you opened them. You can turn this off.
+- **Old sign-in codes tidy themselves away too.** Emails with a sign-in code or link move to Trash a day after it stops working. You can change this in Settings, Sign-in codes.
+- **A keeping time for each folder**, if you choose one. After that time its emails move to Archive or Trash. Every folder starts on Keep forever.
 - **Phishing review.** Suspicious emails are set aside with the reasons shown, and their links and attachments are switched off.
 - **Unsubscribe from mailing lists** from an email's menu.
 - **See attached pictures, PDFs, text, Word (.docx) and ODT files** inside the app.
@@ -61,7 +63,7 @@ Pigeonook tells you when there is a new version, and you choose when to install 
 ## Known limits
 
 - English only.
-- It fetches the last 90 days of email. Older email stays with your provider.
+- Older email arrives in the background, a little at a time, while Pigeonook is open. Phones start with the last year and PCs with everything. You can change this in Settings, Older emails.
 - No phishing filter catches everything, so take care with unexpected links even when there is no warning.
 - Discount codes and dates inside pictures can't be read.
 - On Windows, new email is checked only while Pigeonook is running.
