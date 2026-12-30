@@ -13,7 +13,7 @@ This page holds the installers. Pigeonook also looks here for updates.
 - **Shop offers that tidy themselves away.** Offers with a clear end date move to Trash the day after they end, whether or not you opened them. You can turn this off.
 - **Phishing review.** Suspicious emails are set aside with the reasons shown, and their links and attachments are switched off.
 - **Unsubscribe from mailing lists** from an email's menu.
-- **See attached pictures, PDFs and text** inside the app.
+- **See attached pictures, PDFs, text, Word (.docx) and ODT files** inside the app.
 - **End-to-end encrypted email**, using the OpenPGP standard.
 - **Sync between your devices**, if you turn it on. Your folders and sorting choices are encrypted and kept in your own mailbox.
 - **App lock**, for the whole app or for single accounts.
