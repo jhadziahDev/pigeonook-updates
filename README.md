@@ -12,6 +12,8 @@ This page holds the installers. Pigeonook also looks here for updates.
 - **Automatic folders** for things like bills, orders and marketing. You can change what goes where.
 - **Shop offers that tidy themselves away.** Offers with a clear end date move to Trash the day after they end, whether or not you opened them. You can turn this off.
 - **Phishing review.** Suspicious emails are set aside with the reasons shown, and their links and attachments are switched off.
+- **Unsubscribe from mailing lists** from an email's menu.
+- **See attached pictures, PDFs and text** inside the app.
 - **End-to-end encrypted email**, using the OpenPGP standard.
 - **Sync between your devices**, if you turn it on. Your folders and sorting choices are encrypted and kept in your own mailbox.
 - **App lock**, for the whole app or for single accounts.
@@ -21,6 +23,7 @@ This page holds the installers. Pigeonook also looks here for updates.
 - Pigeonook connects straight to your email provider. It has no server of its own and collects no usage data.
 - Emails and sign-in details saved on your device are encrypted.
 - Pictures in emails are blocked until you choose to show them, because they can tell a sender that you opened the email.
+- If you choose to unsubscribe, Pigeonook contacts that mailing list directly, so its sender learns that your address is in use.
 - Pigeonook checks this page for updates, at most once a day. GitHub can see your internet address, but nothing about you or your email. You can turn the check off in Settings, Updates.
 
 ## Which accounts work
