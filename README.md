@@ -9,7 +9,7 @@ This page holds the installers. Pigeonook also looks here for updates.
 ## What it does
 
 - **All your accounts together**, or one at a time, with Focused and Other inboxes.
-- **Automatic folders** for things like bills, orders and marketing. You can change what goes where.
+- **Automatic folders** for things like bills, orders, deliveries and marketing. You can change what goes where.
 - **Shop offers that tidy themselves away.** Offers with a clear end date move to Trash the day after they end, whether or not you opened them. You can turn this off.
 - **Old sign-in codes tidy themselves away too.** Emails with a sign-in code or link move to Trash a day after it stops working. You can change this in Settings, Sign-in codes.
 - **A keeping time for each folder**, if you choose one. After that time its emails move to Archive or Trash. Every folder starts on Keep forever.
