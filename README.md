@@ -14,6 +14,7 @@ This page holds the installers. Pigeonook also looks here for updates.
 - **Shop offers that tidy themselves away.** Offers with a clear end date move to Trash the day after they end, whether or not you opened them. You can turn this off.
 - **Old sign-in codes tidy themselves away too.** Emails with a sign-in code or link move to Trash a day after it stops working. You can change this in Settings, Sign-in codes.
 - **A keeping time for each folder**, if you choose one. After that time its emails move to Archive or Trash. Every folder starts on Keep forever.
+- **Appointments** found in your emails show their day and time, and on the day they stand above your inbox.
 - **Phishing review.** Suspicious emails are set aside with the reasons shown, and their links and attachments are switched off.
 - **Unsubscribe from mailing lists** from an email's menu.
 - **See attached pictures, PDFs, text, Word (.docx) and ODT files** inside the app.
